@@ -1,11 +1,11 @@
-### On the 9th week, I focus on learning how to provide authentication function and support access control on different content, following are the experiments
+On the 9th week, I focus on learning how to provide authentication function and support access control on different content, following are the experiments
 1) Passport - Simple Authentication 
 2) Passport - Protect Server APIs 
 3) Passport/AngularJS - Access control on app views 
 4) Passport - Integrate authentication with MongoDB 
 5) Passport - Logout function 
 
-### Passport - Simple Authentication
+#### Passport - Simple Authentication
 This experiment focus on using passport module to authenticate user through a SignIn page. Since passport package authentication mechanisms, known as strategies, as individual modules, we only use local strategy to authenticate users.
 
 ## Passport - Protect Server APIs
