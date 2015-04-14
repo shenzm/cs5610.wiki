@@ -1,5 +1,3 @@
-<h2>Week10</h2>
-
 <p>
     On the 10th week, I focus on completing the UI components, and revising
     previous UI pages with more sophisticated design<br />
